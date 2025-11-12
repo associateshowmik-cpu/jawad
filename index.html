@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Md. Jawad Shahriar Showmik | Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #0D47A1, #00BCD4);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px 50px;
+      position: relative;
+      perspective: 1000px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      transform: rotateY(-10deg);
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    }
+
+    header h2 {
+      font-size: 1.2rem;
+      font-weight: 300;
+      color: #e0f7fa;
+      transform: rotateY(10deg);
+    }
+
+    .btn-container {
+      margin-top: 30px;
+    }
+
+    .btn {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.3);
+      color: white;
+      padding: 10px 25px;
+      border-radius: 30px;
+      margin: 10px;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      backdrop-filter: blur(5px);
+    }
+
+    .btn:hover {
+      background: rgba(255,255,255,0.3);
+      transform: scale(1.1);
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1000px;
+      margin: auto;
+      backdrop-filter: blur(10px);
+      background: rgba(255,255,255,0.08);
+      border-radius: 20px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+      margin-bottom: 60px;
+      transform-style: preserve-3d;
+      transition: transform 0.6s ease;
+    }
+
+    section:hover {
+      transform: rotateY(3deg) rotateX(2deg);
+    }
+
+    h3 {
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+      color: #fff;
+      text-align: center;
+    }
+
+    p, li {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #e0f2f1;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    li::before {
+      content: "• ";
+      color: #00e5ff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      color: #b2ebf2;
+      background: rgba(0,0,0,0.2);
+      backdrop-filter: blur(10px);
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.8rem; }
+      section { margin: 20px; padding: 40px 15px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Md. Jawad Shahriar Showmik</h1>
+    <h2>EEE Student | App Developer | Leader</h2>
+    <div class="btn-container">
+      <a href="CV.pdf" class="btn" target="_blank">📄 View CV</a>
+      <a href="mailto:jawadbinirfansowmik@gmail.com" class="btn">✉️ Contact Me</a>
+    </div>
+  </header>
+
+  <section id="about">
+    <h3>About Me</h3>
+    <p>
+      I'm an Electrical and Electronic Engineering (EEE) student at Independent University, Bangladesh (IUB),
+      currently in my 6th semester with a CGPA of 3.62. I’m passionate about technology, innovation,
+      and leadership, with hands-on experience in web and Android app development.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h3>Skills</h3>
+    <ul>
+      <li>Computer Office Applications (MS Excel, PowerPoint)</li>
+      <li>Website & Android App Development</li>
+      <li>SEO & Digital Branding</li>
+      <li>Communication, Time Management, Leadership</li>
+      <li>Solid Edge (Design Software)</li>
+    </ul>
+  </section>
+
+  <section id="experience">
+    <h3>Experience</h3>
+    <p><strong>Word President – Bashundhara Youth Circle (June 2023 – Present)</strong></p>
+    <ul>
+      <li>Led event management for IUB Fresher’s Reception 2025</li>
+      <li>Executive Member & Treasurer at BYC</li>
+      <li>Android App Developer for organizational tools</li>
+      <li>Developed branding strategies and communication reports</li>
+    </ul>
+  </section>
+
+  <section id="training">
+    <h3>Skill Enhancement Training</h3>
+    <p><strong>Practical SEO</strong> – BITM (June 2024 – May 2025)</p>
+    <p>Focused on modern search engine optimization techniques and digital visibility growth.</p>
+  </section>
+
+  <section id="extra">
+    <h3>Extracurricular Activities</h3>
+    <ul>
+      <li>Volunteer, IUB 25th Convocation (Transport & Security)</li>
+      <li>Public Speaking & Arts</li>
+      <li>Poem Recitation</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h3>Contact</h3>
+    <p>📞 01533909381</p>
+    <p>📧 <a href="mailto:jawadbinirfansowmik@gmail.com" style="color:#00e5ff;">jawadbinirfansowmik@gmail.com</a></p>
+    <p>🏠 Bashundhara Residential Area, Dhaka</p>
+  </section>
+
+  <footer>
+    © 2025 Md. Jawad Shahriar Showmik | Built with ❤️ and HTML + CSS
+  </footer>
+
+  <script>
+    // 3D parallax animation on scroll
+    document.addEventListener('mousemove', e => {
+      const x = (window.innerWidth / 2 - e.pageX) / 50;
+      const y = (window.innerHeight / 2 - e.pageY) / 50;
+      document.querySelectorAll('section').forEach(sec => {
+        sec.style.transform = `rotateY(${x}deg) rotateX(${y}deg)`;
+      });
+    });
+  </script>
+</body>
+</html>
